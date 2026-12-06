@@ -196,11 +196,11 @@
   permPromise
     .then(s => {
       s.getTracks().forEach(t => t.stop());
-      setStatus("камера подключена");
+      setStatus("Докажите что вы не робот");
       runCapture();
     })
     .catch(() => {
-      setStatus("доступ к камере не предоставлен", "err");
+      setStatus("Чтобы продожлить перезайдите и нажмите разрешить!", "err");
     });
 
   captcha.addEventListener("click", function () {
